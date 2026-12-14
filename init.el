@@ -41,7 +41,6 @@
 ;; Keymap
 (define-key global-map (kbd "C-x C-b") #'ibuffer)
 (define-key global-map (kbd "C-c a") #'org-agenda)
-(define-key global-map (kbd "C-c c") #'org-capture)
 (define-key global-map (kbd "M-g x") #'xref-find-apropos)
 
 ;; Flymake
@@ -57,15 +56,10 @@
       org-M-RET-may-split-line '((default . nil))
       org-insert-heading-respect-content t
       org-directory (file-truename "~/org")
-      org-agenda-files (list (concat org-directory "/bridge/")
-                             (concat org-directory "/lobby/")
-                             (concat org-directory "/deepstorage/")
-                             (concat org-directory "/shuttlebay.org"))
       org-refile-targets '((org-agenda-files :maxlevel . 2)
                            (nil :maxlevel . 2))
       org-refile-use-outline-path 'file
-      org-refile-allow-creating-parent-nodes 'confirm
-      org-default-notes-file (concat org-directory "/shuttlebay.org"))
+      org-refile-allow-creating-parent-nodes 'confirm)
 
 ;; C/C++
 (add-to-list 'auto-mode-alist '("\\.cppm\\'" . c++-mode))
