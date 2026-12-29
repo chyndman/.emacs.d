@@ -13,6 +13,10 @@
     (when (file-directory-p default-directory)
       (normal-top-level-add-subdirs-to-load-path))))
 
+;; MELPA
+(require 'package)
+(add-to-list 'package-archives '("melpa" . "https://melpa.org/packages/") t)
+
 ;; Core
 (global-hl-line-mode t)
 (show-paren-mode t)
